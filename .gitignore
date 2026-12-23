@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env
+.env.local
+coverage
+*.tsbuildinfo
+.wrangler
+apps/native/src-tauri/target
+apps/native/src-tauri/gen

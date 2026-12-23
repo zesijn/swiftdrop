@@ -1,0 +1,16 @@
+{
+  "name": "SwiftDrop 闪传",
+  "short_name": "SwiftDrop",
+  "description": "手机、电脑、Pad 跨网高速端到端加密文件互传",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "swiftdrop-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@12.30.1",
+  "description": "SwiftDrop — Cross-device, cross-network, E2EE fast file transfer (LAN-first + P2P + Relay)",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @swiftdrop/server --filter @swiftdrop/web dev",
+    "dev:server": "pnpm --filter @swiftdrop/server dev",
+    "dev:web": "pnpm --filter @swiftdrop/web dev",
+    "dev:cf": "pnpm --filter @swiftdrop/web build && pnpm --filter @swiftdrop/cf-worker dev",
+    "deploy:cf": "pnpm build && pnpm --filter @swiftdrop/cf-worker run deploy",
+    "dev:app": "pnpm --filter @swiftdrop/native run dev",
+    "build:macos": "pnpm --filter @swiftdrop/native run build:macos",
+    "build:windows": "pnpm --filter @swiftdrop/native run build:windows",
+    "build:android": "pnpm --filter @swiftdrop/native run android:build",
+    "build:ios": "pnpm --filter @swiftdrop/native run ios:build",
+    "build": "pnpm --filter @swiftdrop/core build && pnpm --filter @swiftdrop/server build && pnpm --filter @swiftdrop/web build",
+    "test": "pnpm --filter @swiftdrop/core test && pnpm --filter @swiftdrop/server test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

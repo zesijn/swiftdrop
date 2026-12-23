@@ -1,0 +1,12 @@
+services:
+  swiftdrop:
+    build: .
+    container_name: swiftdrop
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    environment:
+      - NODE_ENV=production
+      - PORT=8787
+      # Optional: Add your own TURN server (e.g. Coturn or Cloudflare Calls TURN) for strict symmetric NATs
+      # - SWIFTDROP_ICE_SERVERS=[{"urls":"stun:stun.cloudflare.com:3478"},{"urls":"turn:turn.yourdomain.com:3478","username":"user","credential":"pass"}]
